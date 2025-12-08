@@ -46,10 +46,16 @@ export default function Hero() {
                 Canlı Destek
               </a>
               <Link
-                href="/hizmetler"
+                href="/kiralik-hacker"
+                className="inline-flex items-center justify-center gap-2 rounded-lg border-2 border-blue-600 bg-blue-600 px-8 py-4 text-lg font-semibold text-white hover:bg-blue-700 transition-colors"
+              >
+                Kiralık Hacker
+              </Link>
+              <Link
+                href="/hacker-bul"
                 className="inline-flex items-center justify-center gap-2 rounded-lg border-2 border-gray-300 bg-white px-8 py-4 text-lg font-semibold text-gray-900 hover:border-blue-600 hover:text-blue-600 transition-colors"
               >
-                Hizmetleri İncele
+                Hacker Bul
               </Link>
             </div>
 

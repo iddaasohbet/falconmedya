@@ -1,6 +1,7 @@
 "use client";
 
 import { RefreshCw, Unlock, Lock, Search, ShieldCheck, MapPin } from "lucide-react";
+import Link from "next/link";
 
 const services = [
   {
@@ -74,6 +75,22 @@ export default function Services() {
             DDoS koruma, penetrasyon testi, veri kurtarma, ransomware kaldırma, siber güvenlik danışmanlığı. 
             İşlemler ortalama <strong>1-24 saat</strong> içinde tamamlanır. 7/24 acil profesyonel destek!
           </p>
+        </div>
+
+        {/* Quick Links */}
+        <div className="flex flex-wrap justify-center gap-4 mb-12">
+          <Link 
+            href="/kiralik-hacker" 
+            className="inline-flex items-center gap-2 bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors"
+          >
+            🔥 Kiralık Hacker Rehberi
+          </Link>
+          <Link 
+            href="/hacker-bul" 
+            className="inline-flex items-center gap-2 bg-gray-800 text-white px-6 py-3 rounded-lg font-semibold hover:bg-gray-900 transition-colors"
+          >
+            🎯 Hacker Bul Rehberi
+          </Link>
         </div>
 
         {/* Services Grid - Tamamen Farklı Tasarım */}

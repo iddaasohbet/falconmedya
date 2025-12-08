@@ -3,10 +3,11 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import Link from "next/link";
+import Script from "next/script";
 
 export const metadata: Metadata = {
-  title: "🔥 Hacker Bul | Güvenilir Hacker Nasıl Bulunur | Profesyonel Hacker Kirala | Hacker Arıyorum | Hacker Tutmak | Instagram Hesabı Çalındı Acil Yardım (2025)",
-  description: '💥 Hacker bul, güvenilir hacker nasıl bulunur? Profesyonel hacker kirala, hacker arıyorum, hacker tutmak. Instagram hesabı çalındı, Facebook hesap kurtarma, WhatsApp çalındı acil yardım. Beyaz şapkalı hacker (white hat hacker), etik hacker hizmetleri. Web sitesi hacklendi ne yapmalı? Siber güvenlik uzmanı, penetrasyon testi, DDoS koruma. 7/24 güvenilir profesyonel destek. Tel: 0534 475 40 86',
+  title: "Hacker Bul | Güvenilir Hacker Nasıl Bulunur 2025 | Acil Destek",
+  description: 'Hacker bul, güvenilir hacker arıyorum diyorsanız doğru adrestesiniz! Profesyonel hacker bul hizmeti ile hesabınızı geri alın. Instagram çalındı, Facebook, WhatsApp kurtarma. Hacker nasıl bulunur? ☎ 0534 475 40 86',
   keywords: [
     // Ana Hacker Kelimeleri - MEGA HARD
     "hacker bul",
@@ -79,8 +80,78 @@ export const metadata: Metadata = {
 };
 
 export default function HackerBulPage() {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://www.falconmedya.com/hacker-bul#article",
+        headline: "Hacker Bul - Güvenilir Hacker Nasıl Bulunur 2025",
+        description: "Hacker bul rehberi. Güvenilir hacker nasıl bulunur? Profesyonel hacker kirala hizmeti ile hesabınızı kurtarın.",
+        image: "https://www.falconmedya.com/hacker-bul-og.jpg",
+        author: {
+          "@type": "Organization",
+          name: "Kiralık Hacker",
+          url: "https://www.falconmedya.com"
+        },
+        publisher: {
+          "@type": "Organization",
+          name: "Kiralık Hacker",
+          logo: {
+            "@type": "ImageObject",
+            url: "https://www.falconmedya.com/logo.png"
+          }
+        },
+        datePublished: "2025-01-15",
+        dateModified: new Date().toISOString().split('T')[0],
+        mainEntityOfPage: {
+          "@type": "WebPage",
+          "@id": "https://www.falconmedya.com/hacker-bul"
+        }
+      },
+      {
+        "@type": "Service",
+        "@id": "https://www.falconmedya.com/hacker-bul#service",
+        name: "Hacker Bul Hizmeti",
+        description: "Güvenilir hacker bul, profesyonel hacker arıyorum sorunlarına çözüm. Hesap kurtarma ve siber güvenlik.",
+        provider: {
+          "@type": "Organization",
+          name: "Kiralık Hacker",
+          url: "https://www.falconmedya.com"
+        },
+        areaServed: {
+          "@type": "Country",
+          name: "Turkey"
+        },
+        serviceType: "Hacker Bul, Güvenilir Hacker, Hesap Kurtarma"
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: "Ana Sayfa",
+            item: "https://www.falconmedya.com"
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "Hacker Bul",
+            item: "https://www.falconmedya.com/hacker-bul"
+          }
+        ]
+      }
+    ]
+  };
+
   return (
     <>
+      <Script
+        id="hacker-bul-schema"
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <Header />
       <main className="bg-white">
         {/* Hero Section */}
@@ -91,10 +162,10 @@ export default function HackerBulPage() {
                 2025 En Profesyonel Çözüm Rehberi
               </div>
               <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6 leading-tight">
-                Hacker Bul – Kiralık Hacker – Hacker Arıyorum
+                Hacker Bul
               </h1>
               <p className="text-xl text-gray-600 leading-relaxed max-w-3xl mx-auto">
-                Hesap kurtarma, siber güvenlik desteği ve uzman yardımı için güvenilir, hızlı ve profesyonel çözüm yolları.
+                <strong>Hacker bul</strong>, güvenilir <strong>hacker arıyorum</strong> diyorsanız doğru adrestesiniz. Hesap kurtarma, siber güvenlik desteği ve uzman yardımı için güvenilir ve profesyonel çözüm.
               </p>
             </div>
           </div>

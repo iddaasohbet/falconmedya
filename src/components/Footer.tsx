@@ -175,8 +175,11 @@ export default function Footer() {
               © {new Date().getFullYear()} Tüm hakları saklıdır.
             </p>
 
-            <div className="flex gap-6 text-sm">
-              <Link href="/hacker-bul" className="text-gray-600 hover:text-blue-600 transition-colors font-semibold">
+            <div className="flex flex-wrap gap-4 md:gap-6 text-sm">
+              <Link href="/kiralik-hacker" className="text-blue-600 hover:text-blue-700 transition-colors font-bold">
+                Kiralık Hacker
+              </Link>
+              <Link href="/hacker-bul" className="text-blue-600 hover:text-blue-700 transition-colors font-bold">
                 Hacker Bul
               </Link>
               <Link href="/gizlilik-politikasi" className="text-gray-600 hover:text-blue-600 transition-colors">

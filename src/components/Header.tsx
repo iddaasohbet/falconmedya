@@ -41,12 +41,24 @@ export default function Header() {
         </Link>
 
         {/* Desktop Navigation */}
-        <nav className="hidden items-center gap-8 md:flex">
+        <nav className="hidden items-center gap-6 lg:gap-8 md:flex">
           <Link
             href="/"
             className="text-sm font-medium text-gray-700 hover:text-blue-600 transition-colors"
           >
             Ana Sayfa
+          </Link>
+          <Link
+            href="/kiralik-hacker"
+            className="text-sm font-bold text-blue-600 hover:text-blue-700 transition-colors"
+          >
+            Kiralık Hacker
+          </Link>
+          <Link
+            href="/hacker-bul"
+            className="text-sm font-bold text-blue-600 hover:text-blue-700 transition-colors"
+          >
+            Hacker Bul
           </Link>
           <Link
             href="/hizmetler"
@@ -100,6 +112,22 @@ export default function Header() {
                 onClick={() => setOpen(false)}
               >
                 Ana Sayfa
+              </Link>
+
+              <Link
+                href="/kiralik-hacker"
+                className="block py-2 text-blue-600 hover:text-blue-700 font-bold"
+                onClick={() => setOpen(false)}
+              >
+                🔥 Kiralık Hacker
+              </Link>
+
+              <Link
+                href="/hacker-bul"
+                className="block py-2 text-blue-600 hover:text-blue-700 font-bold"
+                onClick={() => setOpen(false)}
+              >
+                🎯 Hacker Bul
               </Link>
               
               <div>

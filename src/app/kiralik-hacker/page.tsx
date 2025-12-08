@@ -3,10 +3,11 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import Link from "next/link";
+import Script from "next/script";
 
 export const metadata: Metadata = {
-  title: "💥 Kiralık Hacker | Profesyonel Hacker Kirala | Güvenilir Beyaz Şapkalı Hacker | Etik Hacker | Instagram Hesabı Çalındı | Facebook Hesap Kurtarma | Siber Güvenlik Uzmanı (2025)",
-  description: '🔥 Kiralık hacker, profesyonel hacker kirala, güvenilir hacker tutmak. Instagram hesabı çalındı acil çözüm! Facebook hesap kurtarma, WhatsApp çalındı, Gmail şifre kurtarma. Beyaz şapkalı hacker (white hat hacker), etik hacker, siber güvenlik uzmanı. Web sitesi hacklendi ne yapmalı? DDoS koruma, penetrasyon testi, veri kurtarma, ransomware kaldırma. İstanbul, Ankara, İzmir siber güvenlik danışmanlığı. 7/24 profesyonel uzman destek. Tel: 0534 475 40 86',
+  title: "Kiralık Hacker | Profesyonel Hacker Kirala 2025 | 7/24 Destek",
+  description: 'Kiralık hacker mı arıyorsunuz? Profesyonel hacker kirala hizmeti ile hesap kurtarma, siber güvenlik desteği alın. Güvenilir kiralık hacker ekibi 7/24 hizmetinizde. Instagram hesabı çalındı, Facebook, WhatsApp kurtarma. ☎ 0534 475 40 86',
   keywords: [
     // Kiralık Hacker - ULTRA HARD
     "kiralık hacker",
@@ -106,8 +107,78 @@ export const metadata: Metadata = {
 };
 
 export default function KiralikHackerPage() {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://www.falconmedya.com/kiralik-hacker#article",
+        headline: "Kiralık Hacker - Profesyonel Hacker Kirala 2025",
+        description: "Kiralık hacker hizmeti ile güvenli ve profesyonel dijital güvenlik desteği alın. Instagram, Facebook, WhatsApp hesap kurtarma.",
+        image: "https://www.falconmedya.com/kiralik-hacker-og.jpg",
+        author: {
+          "@type": "Organization",
+          name: "Kiralık Hacker",
+          url: "https://www.falconmedya.com"
+        },
+        publisher: {
+          "@type": "Organization",
+          name: "Kiralık Hacker",
+          logo: {
+            "@type": "ImageObject",
+            url: "https://www.falconmedya.com/logo.png"
+          }
+        },
+        datePublished: "2025-01-15",
+        dateModified: new Date().toISOString().split('T')[0],
+        mainEntityOfPage: {
+          "@type": "WebPage",
+          "@id": "https://www.falconmedya.com/kiralik-hacker"
+        }
+      },
+      {
+        "@type": "Service",
+        "@id": "https://www.falconmedya.com/kiralik-hacker#service",
+        name: "Kiralık Hacker Hizmeti",
+        description: "Profesyonel kiralık hacker, hacker kirala hizmeti. Hesap kurtarma, siber güvenlik danışmanlığı.",
+        provider: {
+          "@type": "Organization",
+          name: "Kiralık Hacker",
+          url: "https://www.falconmedya.com"
+        },
+        areaServed: {
+          "@type": "Country",
+          name: "Turkey"
+        },
+        serviceType: "Kiralık Hacker, Hacker Kirala, Siber Güvenlik"
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: "Ana Sayfa",
+            item: "https://www.falconmedya.com"
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "Kiralık Hacker",
+            item: "https://www.falconmedya.com/kiralik-hacker"
+          }
+        ]
+      }
+    ]
+  };
+
   return (
     <>
+      <Script
+        id="kiralik-hacker-schema"
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <Header />
       <main className="bg-white">
         {/* Hero Section */}
@@ -118,10 +189,10 @@ export default function KiralikHackerPage() {
                 2025 Profesyonel Çözümler
               </div>
               <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6 leading-tight">
-                Kiralık Hacker – Profesyonel Etik Hacker Hizmeti
+                Kiralık Hacker
               </h1>
               <p className="text-xl text-gray-600 leading-relaxed max-w-3xl mx-auto">
-                Güvenilir, profesyonel ve etik hacker desteği ile dijital güvenlik problemlerinizi çözün. Hesap kurtarma, siber güvenlik ve uzman danışmanlık hizmetleri.
+                <strong>Kiralık hacker</strong> arıyorsanız doğru yerdesiniz. Profesyonel <strong>hacker kirala</strong> hizmeti ile güvenilir, etik ve yasal dijital güvenlik desteği alın. Hesap kurtarma, siber güvenlik danışmanlığı ve 7/24 uzman destek.
               </p>
             </div>
           </div>
